@@ -1,0 +1,2 @@
+!function e(t,r){var n=document.createElement("ul"),a=!0,l=!1,o=void 0;try{for(var c,i=Object.keys(r)[Symbol.iterator]();!(a=(c=i.next()).done);a=!0){var u=c.value,y=document.createElement("li");y.textContent=u;var d=r[u];Object.keys(d).length>0&&e(y,d),n.append(y)}}catch(e){l=!0,o=e}finally{try{a||null==i.return||i.return()}finally{if(l)throw o}}t.append(n)}(document.querySelector("#tree"),{Drink:{Wine:{},Schnaps:{}},Fruit:{Red:{Cherry:{},Strawberry:{}},Yellow:{Banana:{},Pineapple:{}}}});
+//# sourceMappingURL=index.3f6c9526.js.map
